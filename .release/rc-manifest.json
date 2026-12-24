@@ -1,20 +1,21 @@
 {
-  "version": "1.0.25",
+  "version": "1.0.26",
   "rc": 1,
-  "branch": "rc/1.0.25-rc.1",
-  "baseMaster": "eae9e43e0f116bc2c09d46f1120e127c2bda51cc",
-  "baseTag": "v1.0.24",
+  "branch": "rc/1.0.26-rc.1",
+  "baseMaster": "05b1e9916a5c850a0e2d0e6bdaa88c9ee1fe212b",
+  "baseTag": "v1.0.25",
   "tasks": [
-    1761
+    32
   ],
-  "taskRepository": "ControleOnline/app-community",
+  "taskRepository": "ControleOnline/ui-tests",
   "frozen": true,
   "repositories": {
-    "ControleOnline/ui-tests": "40677d3fc474543f523a592770ff59771b0490c3"
+    "ControleOnline/ui-tests": "97ada94bbf19fd75794133739b826a736b419df8"
   },
   "sources": {
-    "versão de produção v1.0.24": "d15c2da0f1f74af87b3cb9ba8a02f60331fd7c5c",
-    "staging": "c24b78859af9c8fe0e97bb244261892b73cfc0ef",
-    "dev": "d15c2da0f1f74af87b3cb9ba8a02f60331fd7c5c"
+    "task-32": "49b32eeda078002168a09ac23e965990a6d29636"
+  },
+  "validation": {
+    "rc1": "Pacote agents-brain-community#574 em lote (Kim 24/12): so a renomeacao agents-mcp -> agents-brain-community, sem mudanca de codigo."
   }
 }
